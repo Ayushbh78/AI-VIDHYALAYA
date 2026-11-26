@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Check your paper - AI विद्यालय{% endblock %}
+{% block content %}
+<section class="tool-head"><h1>📤 Check your uploaded paper</h1>
+  <p class="muted">The questions below are copied from your PDF exactly as they are. Check the marks and answers, leave out anything that did not copy well, then start the exam.</p></section>
+<div id="up-root" data-pid="{{ pid }}"><p class="muted">Preparing your paper…</p></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/examupload.js', v=asset_v) }}"></script>{% endblock %}
